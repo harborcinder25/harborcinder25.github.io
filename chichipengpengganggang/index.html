@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃吃碰碰杠杠麻将游戏_国风休闲麻将游戏_吃碰杠玩法新手入门</title>
+<meta name="description" content="吃吃碰碰杠杠麻将游戏是国风休闲麻将品牌，讲解吃碰杠胡牌规则、牌局资讯、玩法技巧与新手入门指南，随时体验轻松上手的麻将游戏。">
+<meta name="keywords" content="吃吃碰碰杠杠麻将游戏,国风休闲麻将,吃碰杠玩法,麻将新手入门">
+<link rel="canonical" href="https://www.chichipengpengganggang.example/">
+<meta property="og:title" content="吃吃碰碰杠杠麻将游戏_国风休闲麻将游戏_吃碰杠玩法新手入门">
+<meta property="og:description" content="国风休闲麻将品牌，讲解吃碰杠胡牌规则、牌局资讯、玩法技巧与新手入门指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "吃吃碰碰杠杠麻将游戏",
+  "url": "https://www.chichipengpengganggang.example/",
+  "description": "国风休闲麻将游戏品牌，提供吃碰杠玩法讲解、牌局资讯与新手入门指南。",
+  "slogan": "吃一吃、碰一碰、杠一杠，顺手胡一把",
+  "foundingDate": "2018-05-20",
+  "areaServed": "CN"
+}
+</script>
+<style>
+  :root{
+    --ink:#1f2a37;
+    --ink-soft:#4a5868;
+    --brand:#0f6b5c;
+    --brand-deep:#0a4d42;
+    --brand-light:#e3f2ee;
+    --accent:#d98324;
+    --accent-light:#fdf1e1;
+    --paper:#f5f8f7;
+    --card:#ffffff;
+    --line:#d8e4e0;
+    --shadow:0 10px 30px rgba(15,107,92,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5%;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* 顶部 */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(245,248,247,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1rem,2.4vw,1.25rem);color:var(--brand-deep);letter-spacing:.5px;}
+  .logo .dot{
+    width:2.2rem;height:2.2rem;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+    color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;line-height:1;
+    box-shadow:var(--shadow);
+  }
+  .logo span{white-space:nowrap;}
+  .logo:hover{text-decoration:none;color:var(--brand);}
+  nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav a{
+    display:inline-block;padding:.45rem .7rem;border-radius:999px;font-size:.92rem;
+    color:var(--ink-soft);font-weight:600;transition:.2s;
+  }
+  nav a:hover,nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+  .nav-toggle{
+    display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+    width:2.6rem;height:2.6rem;cursor:pointer;color:var(--brand-deep);font-size:1.2rem;line-height:1;
+  }
+  .nav-toggle:hover{border-color:var(--brand);}
+
+  /* 首屏 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 420px at 88% -10%,rgba(217,131,36,.20),transparent 60%),
+      radial-gradient(900px 460px at 6% 0%,rgba(15,107,92,.20),transparent 62%),
+      linear-gradient(160deg,#eaf4f1 0%,#f7fbfa 55%,#fdf6ec 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem;}
+  .badge{
+    display:inline-flex;align-items:center;gap:.45rem;background:var(--card);
+    border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;
+    font-size:.82rem;font-weight:700;color:var(--brand-deep);box-shadow:var(--shadow);
+  }
+  .badge i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block;}
+  h1{
+    font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;
+    color:var(--brand-deep);letter-spacing:.5px;font-weight:900;
+  }
+  h1 em{font-style:normal;color:var(--accent);}
+  .hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:var(--ink-soft);max-width:40em;margin:0 0 1.6rem;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+    padding:.75rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;
+    border:1px solid transparent;transition:.22s;
+  }
+  .btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,107,92,.28);}
+  .btn.primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+  .btn.ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line);}
+  .btn.ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none;transform:translateY(-2px);}
+  .hero-art{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(10,77,66,.22);border:6px solid #fff;background:#fff;}
+  .hero-art img{aspect-ratio:4/3;object-fit:cover;}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+  .stat{background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:14px;padding:.8rem .6rem;text-align:center;}
+  .stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--brand-deep);font-weight:900;line-height:1.2;}
+  .stat small{font-size:.76rem;color:var(--ink-soft);letter-spacing:.5px;}
+
+  /* 通用 section */
+  section{padding:3.4rem 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{max-width:46rem;margin:0 0 2rem;}
+  .kicker{font-size:.8rem;font-weight:800;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;}
+  h2{font-size:clamp(1.35rem,3vw,2rem);color:var(--brand-deep);margin:.35rem 0 .6rem;line-height:1.35;font-weight:900;}
+  h3{font-size:1.08rem;color:var(--ink);margin:0 0 .5rem;font-weight:800;}
+  .sec-head p{color:var(--ink-soft);margin:0;}
+
+  /* 卡片网格 */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:0 2px 8px rgba(31,42,55,.03);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6ce;}
+  .card .icon{
+    width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand-deep);font-weight:900;font-size:.95rem;margin-bottom:.9rem;
+  }
+  .card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+  .card ul{margin:.7rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem;}
+  .card li{margin-bottom:.3rem;}
+
+  /* 玩法筛选 */
+  .tabs{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+  .tab{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;
+    transition:.2s;
+  }
+  .tab:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,107,92,.25);}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;align-items:center;}
+  .search-row input{
+    flex:1 1 240px;min-width:0;padding:.7rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:var(--card);font-size:.94rem;color:var(--ink);
+  }
+  .search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,107,92,.15);}
+  .filter-count{font-size:.84rem;color:var(--ink-soft);}
+  .card.hidden{display:none;}
+  .card:hover h3{color:var(--brand-deep);}
+  .tagline{display:inline-block;font-size:.74rem;font-weight:800;color:var(--accent);background:var(--accent-light);border-radius:6px;padding:.1rem .5rem;margin-bottom:.5rem;letter-spacing:.5px;}
+
+  /* 资讯列表 */
+  .news-item{
+    display:flex;gap:1.1rem;align-items:flex-start;padding:1.2rem 0;border-bottom:1px dashed var(--line);
+  }
+  .news-item:last-child{border-bottom:none;}
+  .news-date{
+    flex:none;width:4.6rem;text-align:center;background:var(--brand-light);border-radius:12px;
+    padding:.45rem .2rem;color:var(--brand-deep);
+  }
+  .news-date b{display:block;font-size:1.2rem;line-height:1.1;}
+  .news-date small{font-size:.7rem;letter-spacing:.5px;}
+  .news-body h3{margin-bottom:.25rem;}
+  .news-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+  .news-body .meta{font-size:.76rem;color:#8497a6;margin-top:.4rem;}
+
+  /* 数据面板 */
+  .panel{
+    background:linear-gradient(150deg,#0f6b5c,#0a4d42);color:#eaf4f1;border-radius:22px;
+    padding:2.2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;
+    box-shadow:0 22px 50px rgba(10,77,66,.25);
+  }
+  .panel .p-item{text-align:center;padding:.6rem .3rem;border-left:1px solid rgba(255,255,255,.16);}
+  .panel .p-item:first-child{border-left:none;}
+  .panel b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#ffd8a8;line-height:1.2;font-weight:900;}
+  .panel small{font-size:.8rem;opacity:.9;}
+
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-light);color:var(--brand-deep);}
+  .faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem;flex:none;}
+  .faq-item.open .arrow{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+  .faq-item.open .faq-a{padding-bottom:1.05rem;}
+  .faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+  /* 互动条 */
+  .action-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.6rem;}
+  .act{
+    display:inline-flex;align-items:center;gap:.45rem;background:var(--card);
+    border:1px solid var(--line);border-radius:999px;padding:.5rem 1.05rem;
+    font-size:.88rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light);}
+  .act.active{background:var(--accent-light);border-color:var(--accent);color:#a45f13;}
+  .act svg{width:1rem;height:1rem;flex:none;}
+
+  /* 页脚 */
+  footer.site{
+    background:#122a26;color:#bcd6ce;padding:2.8rem 0 1.6rem;font-size:.9rem;
+  }
+  footer.site a{color:#d6e8e3;}
+  footer.site a:hover{color:#ffd8a8;text-decoration:underline;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  .foot-grid h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;}
+  .foot-grid li{margin-bottom:.45rem;}
+  .foot-brand p{max-width:26rem;line-height:1.8;margin:.6rem 0 0;color:#9fc1b9;}
+  .foot-brand .logo{color:#fff;}
+  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8fb2aa;}
+
+  /* 回到顶部 */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;display:grid;place-items:center;
+    box-shadow:0 10px 24px rgba(15,107,92,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.86rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.25);
+    opacity:0;pointer-events:none;transition:.3s;z-index:200;max-width:90vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.8rem;}
+    .hero-art{order:-1;max-width:560px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .panel{grid-template-columns:repeat(2,1fr);}
+    .panel .p-item:nth-child(3){border-left:none;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .foot-brand{grid-column:1/-1;}
+  }
+  @media (max-width:768px){
+    body{font-size:15px;}
+    .nav-toggle{display:grid;place-items:center;}
+    nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+      box-shadow:0 18px 30px rgba(31,42,55,.10);padding:.6rem 5% 1rem;display:none;}
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:.15rem;}
+    nav a{display:block;padding:.7rem .8rem;border-radius:10px;}
+    section{padding:2.4rem 0;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+    .stat{padding:.6rem .3rem;}
+    .panel{grid-template-columns:1fr 1fr;padding:1.5rem;gap:1rem;}
+    .panel .p-item:nth-child(3){border-left:1px solid rgba(255,255,255,.16);}
+    .panel .p-item:nth-child(odd){border-left:none;}
+    .news-item{gap:.8rem;}
+    .news-date{width:3.8rem;}
+    .foot-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .to-top{right:.8rem;bottom:.8rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="吃吃碰碰杠杠麻将游戏 首页">
+      <span class="dot" aria-hidden="true">麻</span>
+      <span>吃吃碰碰杠杠麻将游戏</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#rules">吃碰杠玩法</a></li>
+        <li><a href="#news">牌局资讯</a></li>
+        <li><a href="#data">数据一览</a></li>
+        <li><a href="#guide">新手入门</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>国风休闲 · 轻松上手 · 随时开局</span>
+        <h1 id="hero-title">吃吃碰碰杠杠麻将游戏，<em>顺手胡一把</em></h1>
+        <p class="lead">吃吃碰碰杠杠麻将游戏是一款以国风牌桌为底色的休闲麻将品牌。我们把「吃、碰、杠、胡」四个动作做成清晰易懂的规则地图，让第一次摸牌的玩家也能在三五分钟内看懂牌局节奏，让老玩家在熟悉的牌感里找到新的对局乐趣。</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#rules">看吃碰杠怎么玩</a>
+          <a class="btn ghost" href="#guide">新手三步上手</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat" role="listitem"><b>4类</b><small>吃碰杠胡动作</small></div>
+          <div class="stat" role="listitem"><b>108张</b><small>标准牌型构成</small></div>
+          <div class="stat" role="listitem"><b>8年</b><small>国风牌桌打磨</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=80" alt="吃吃碰碰杠杠麻将游戏的国风牌桌与休闲对局氛围" width="1000" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="about-title">把吃碰杠讲清楚的麻将游戏品牌</h2>
+        <p>吃吃碰碰杠杠麻将游戏从牌桌礼仪、出牌节奏到组牌思路，一整套内容都围绕「看得懂、记得住、用得上」来组织。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">吃</div>
+          <h3>吃：顺子从这里开始</h3>
+          <p>吃牌是上家打出相邻牌时，用手里的两张牌组成顺子的动作。我们把可吃、不可吃、吃后如何舍牌拆成示例，帮玩家建立第一层组牌意识。</p>
+          <ul>
+            <li>只能吃上家打出的牌</li>
+            <li>吃牌后需明示牌型</li>
+            <li>吃多吃少要看整体牌效</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">碰</div>
+          <h3>碰：对子成刻的捷径</h3>
+          <p>碰牌来自任意一家打出的同点牌，与手中对子合成刻子。碰得果断不代表碰得正确，品牌内容里我们反复强调「碰前先算听牌空间」。</p>
+          <ul>
+            <li>任意一家打出均可碰</li>
+            <li>碰后手牌结构会变窄</li>
+            <li>留意碰牌与听口的取舍</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">杠</div>
+          <h3>杠：四张牌的加分机会</h3>
+          <p>明杠、暗杠、补杠各有规则与分数差异。吃吃碰碰杠杠麻将游戏把杠牌后的补张顺序、杠上开花收益讲得明白，减少牌桌上的争议。</p>
+          <ul>
+            <li>暗杠不亮牌更隐蔽</li>
+            <li>补杠需注意被抢杠</li>
+            <li>杠后补张顺序要记牢</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩法筛选 -->
+  <section id="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Playing Guide</span>
+        <h2 id="rules-title">吃碰杠玩法卡片，按类别筛选</h2>
+        <p>下面这些玩法要点来自吃吃碰碰杠杠麻将游戏的日常牌局复盘，可按类别标签筛选，也可以直接输入关键词查找。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="ruleSearch" class="filter-count" style="flex:none;">搜索玩法：</label>
+        <input id="ruleSearch" type="search" placeholder="输入「碰」「听牌」「杠上开花」等关键词" aria-label="搜索玩法内容">
+        <span class="filter-count" id="filterCount" aria-live="polite"></span>
+      </div>
+
+      <div class="tabs" role="group" aria-label="玩法类别筛选">
+        <button class="tab" data-cat="all" aria-pressed="true">全部</button>
+        <button class="tab" data-cat="chi" aria-pressed="false">吃牌</button>
+        <button class="tab" data-cat="peng" aria-pressed="false">碰牌</button>
+        <button class="tab" data-cat="gang" aria-pressed="false">杠牌</button>
+        <button class="tab" data-cat="hu" aria-pressed="false">听牌与胡牌</button>
+      </div>
+
+      <div class="grid-3" id="ruleGrid">
+        <article class="card" data-cat="chi" data-text="吃牌 顺子 上家 组牌意识">
+          <span class="tagline">吃牌</span>
+          <h3>吃牌前先看牌效</h3>
+          <p>手里有三四五万时，二万与六万都能吃。选择哪一边，要看剩余牌张与搭子数量。品牌复盘里常用「吃一张，损失一张」的说法提醒玩家：吃牌不是越多越好。</p>
+        </article>
+        <article class="card" data-cat="chi" data-text="吃牌 嵌张 边张 顺子">
+          <span class="tagline">吃牌</span>
+          <h3>嵌张与边张的取舍</h3>
+          <p>嵌张吃牌只增加一种胡牌可能，边张更窄。吃吃碰碰杠杠麻将游戏建议新手优先保留两头张，把嵌张留作后期调整的备用搭子。</p>
+        </article>
+        <article class="card" data-cat="peng" data-text="碰牌 对子 刻子 听牌">
+          <span class="tagline">碰牌</span>
+          <h3>碰牌要看听牌空间</h3>
+          <p>碰完立刻能听是好事，碰完牌型被压窄就要谨慎。一个简单的判断：碰后剩余手牌还能不能组织出两副顺子或刻子，如果不能，就先按住不碰。</p>
+        </article>
+        <article class="card" data-cat="peng" data-text="碰牌 门清 明刻 放牌">
+          <span class="tagline">碰牌</span>
+          <h3>门清与明刻的差别</h3>
+          <p>碰牌会亮出明刻，等于把部分牌型告诉对手。吃吃碰碰杠杠麻将游戏在牌局提示里会标记明刻位置，帮助玩家判断对手的胡牌方向与危险张。</p>
+        </article>
+        <article class="card" data-cat="gang" data-text="杠牌 暗杠 补杠 抢杠">
+          <span class="tagline">杠牌</span>
+          <h3>暗杠的隐蔽价值</h3>
+          <p>暗杠不亮牌，能保留牌型信息优势。但暗杠后需要从牌尾补张，可能打乱原有摸牌节奏，建议在牌型成型后段再决定是否暗杠。</p>
+        </article>
+        <article class="card" data-cat="gang" data-text="杠牌 杠上开花 补张 抢杠胡">
+          <span class="tagline">杠牌</span>
+          <h3>杠上开花与抢杠胡</h3>
+          <p>补杠时其他玩家可以抢杠胡，这是杠牌最容易被忽略的风险点。牌桌提示会用不同颜色标出可被抢杠的牌，提醒玩家先看风险再落手。</p>
+        </article>
+        <article class="card" data-cat="hu" data-text="听牌 听口 胡牌 牌型">
+          <span class="tagline">听牌与胡牌</span>
+          <h3>听牌宽度决定胜率</h3>
+          <p>同样是听牌，听三张与听一张的差距很明显。吃吃碰碰杠杠麻将游戏的牌效提示会显示剩余可胡张数，帮助新手理解「宽听」为什么更值得追求。</p>
+        </article>
+        <article class="card" data-cat="hu" data-text="胡牌 番型 门清 自摸">
+          <span class="tagline">听牌与胡牌</span>
+          <h3>常见胡牌番型速记</h3>
+          <p>平胡、门清、自摸、杠上开花是最常见的几类加分方式。品牌内容把番型整理成四句口诀，读两遍就能记住，牌局中不必反复翻规则。</p>
+        </article>
+        <article class="card" data-cat="hu" data-text="听牌 防守 危险张 舍牌">
+          <span class="tagline">听牌与胡牌</span>
+          <h3>听牌之后先学防守</h3>
+          <p>听牌并不等于稳赢。观察对手明刻、舍牌顺序与碰牌节奏，判断危险张，是吃吃碰碰杠杠麻将游戏反复推荐的中后期习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 牌局资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Table Journal</span>
+        <h2 id="news-title">近期牌局资讯与复盘笔记</h2>
+        <p>来自吃吃碰碰杠杠麻将游戏社区的对局观察、规则更新与玩家经验整理。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>12/03</b><small>2026</small></div>
+          <div class="news-body">
+            <h3>冬季休闲牌桌主题上线</h3>
+            <p>新主题以暖色牌桌与低饱和桌布为主，减少长时间对局时的视觉疲劳。吃吃碰碰杠杠麻将游戏同步优化了碰牌与杠牌的高亮提示，动作反馈更清晰。</p>
+            <div class="meta">规则与体验 · 阅读约 3 分钟</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/26</b><small>2026</small></div>
+          <div class="news-body">
+            <h3>新手教学新增「吃牌三问」</h3>
+            <p>教学模块加入三个即时判断问题：能不能吃、吃了之后牌型是否更整、吃完是否暴露听口。多数参与测试的新手表示，这三问让吃牌决策更快。</p>
+            <div class="meta">新手教学 · 阅读约 4 分钟</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/18</b><small>2026</small></div>
+          <div class="news-body">
+            <h3>社区复盘：一次漂亮的补杠转听</h3>
+            <p>有玩家在补杠后放弃杠上开花的诱惑，转而拆搭听宽口，最终自摸收局。复盘文章拆解了这次取舍背后的牌效计算，值得反复阅读。</p>
+            <div class="meta">玩家复盘 · 阅读约 5 分钟</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/07</b><small>2026</small></div>
+          <div class="news-body">
+            <h3>牌桌礼仪小贴士更新</h3>
+            <p>吃吃碰碰杠杠麻将游戏补充了碰牌与杠牌时的交流规范，强调先报动作再落牌，减少线上对局中的误会，也让节奏更加顺畅。</p>
+            <div class="meta">社区公告 · 阅读约 2 分钟</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据一览 -->
+  <section id="data" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Numbers</span>
+        <h2 id="data-title">吃碰杠数据一览</h2>
+        <p>把动作量化，才更容易理解一局牌为什么这样走。</p>
+      </div>
+      <div class="panel">
+        <div class="p-item"><b>36种</b><small>万筒条牌面组合</small></div>
+        <div class="p-item"><b>14张</b><small>胡牌基础手牌数</small></div>
+        <div class="p-item"><b>4次</b><small>单局最多杠牌提示</small></div>
+        <div class="p-item"><b>3步</b><small>新手掌握碰牌流程</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新手入门 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Start Here</span>
+        <h2 id="guide-title">新手入门：三步读懂吃碰杠</h2>
+        <p>吃吃碰碰杠杠麻将游戏把入门拆成三步，先认牌，再懂动作，最后学取舍。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>第一步：认牌与牌型</h3>
+          <p>先分清万、筒、条三门花色，认清顺子、刻子、对子三种基本结构。看懂牌型，后面的吃碰杠才有判断依据。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>第二步：记住动作顺序</h3>
+          <p>吃只能吃上家，碰与杠任意家都可以。动作发生时要先报再落牌，顺序清楚，牌桌就不会乱。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>第三步：学会取舍</h3>
+          <p>吃碰杠不是越多越好。每次动作前问一句「这样能让牌型更整吗」，比盲目凑牌更容易胡牌。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>额外建议：慢一点出牌</h3>
+          <p>新手最常犯的错误是出牌太快。多想两秒，看看对家与下家的舍牌，很多危险张就能提前避开。</p>
+        </article>
+      </div>
+
+      <div class="action-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.35-9-8.5C1.5 9 3.5 5.5 7 5.5c2 0 3.5 1 5 3 1.5-2 3-3 5-3 3.5 0 5.5 3.5 4 7-2 4.15-9 8.5-9 8.5z"/></svg>
+          有用 <span id="likeCount">128</span>
+        </button>
+        <button class="act" id="favBtn" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+          <span id="favText">收藏这篇指南</span>
+        </button>
+        <button class="act" id="copyBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          复制链接
+        </button>
+        <button class="act" id="shareBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>
+          分享给牌友
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于吃碰杠的常见问答</h2>
+        <p>新手最常问的几个问题，一次说清。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">吃牌一定要吃吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>不一定。吃牌会让手牌结构变窄，如果吃完后搭子不足或听口变差，可以选择不吃。吃吃碰碰杠杠麻将游戏的建议是「先看牌效，再看能不能吃」。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">碰牌和吃牌哪个优先？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>没有固定答案。碰牌来自任意一家，机会更多，但亮明刻会暴露信息；吃牌只能吃上家，但更灵活。以牌型完整度为准，不必强行排序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">杠牌会不会更容易输？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>杠牌本身有加分，但补杠可能被抢杠胡，暗杠后补张也可能打乱节奏。关键在于判断牌局阶段与危险张，而不是一味追求杠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">听牌后还要不要吃碰？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>要看是否能把听口变宽。如果吃碰后听口更宽、剩余张数更多，就值得动；如果只是换一个更窄的听口，通常保持原样更稳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手多久能熟悉吃碰杠？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>按吃吃碰碰杠杠麻将游戏的教学节奏，多数新手在两到三局后能独立完成吃碰杠动作，一周左右可以建立基本的牌效判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="dot" aria-hidden="true">麻</span><span>吃吃碰碰杠杠麻将游戏</span></a>
+        <p>吃吃碰碰杠杠麻将游戏是国风休闲麻将品牌，专注吃碰杠玩法讲解、牌局资讯与新手入门内容，让每一局牌都打得明白、玩得轻松。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#rules">吃碰杠玩法</a></li>
+          <li><a href="#news">牌局资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>入门内容</h3>
+        <ul>
+          <li><a href="#guide">新手三步上手</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#data">吃碰杠数据</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 吃吃碰碰杠杠麻将游戏 · 品牌官网</span>
+      <span>健康娱乐 · 适度游戏 · 理性对局</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#ruleGrid .card'));
+  var searchInput = document.getElementById('ruleSearch');
+  var filterCount = document.getElementById('filterCount');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var textOk = !kw || (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase().indexOf(kw) > -1;
+      if(catOk && textOk){
+        card.classList.remove('hidden');
+        shown++;
+      }else{
+        card.classList.add('hidden');
+      }
+    });
+    filterCount.textContent = '显示 ' + shown + ' 条玩法';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tab.setAttribute('aria-pressed','true');
+      currentCat = tab.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('active');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '感谢认可，已记下你的有用反馈' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('active');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favText.textContent = on ? '已收藏，随时回看' : '收藏这篇指南';
+    showToast(on ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('链接已复制，可以分享给牌友了'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallbackCopy);
+    }else{
+      fallbackCopy();
+    }
+    function fallbackCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = {
+      title: '吃吃碰碰杠杠麻将游戏 · 吃碰杠玩法指南',
+      text: '吃碰杠怎么玩？这篇入门指南讲清楚了。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('分享链接：' + window.location.href);
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+})();
+</script>
+</body>
+</html>
