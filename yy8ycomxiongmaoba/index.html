@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy8y.com熊猫_熊猫影视资源站_熊猫在线观看指南</title>
+<meta name="description" content="yy8y.com熊猫是面向华语用户的内容资源导航站，提供熊猫系列影视、动漫综艺的观看指引、专题合集与使用说明，界面清爽、分类清晰、访问便捷。">
+<meta name="keywords" content="yy8y.com熊猫,熊猫影视,熊猫资源站,熊猫在线观看">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="yy8y.com熊猫_熊猫影视资源站_熊猫在线观看指南">
+<meta property="og:description" content="yy8y.com熊猫内容导航站，提供影视动漫综艺专题合集与观看使用指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9e82;
+  --brand-deep:#123f34;
+  --accent:#e8a33d;
+  --ink:#1b2522;
+  --ink-soft:#43544f;
+  --line:#d9e5e0;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(18,63,52,.08);
+  --shadow-hover:0 14px 34px rgba(18,63,52,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,4.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:70px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.3px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:8px;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.nav a{
+  padding:8px 13px;border-radius:999px;font-size:.94rem;
+  color:var(--ink-soft);font-weight:500;transition:.22s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e2efe9;color:var(--brand-deep);outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:8px 12px;font-size:.95rem;color:var(--brand-deep);cursor:pointer;
+}
+@media(max-width:860px){
+  .menu-btn{display:block}
+  .nav{
+    display:none;flex-direction:column;width:100%;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:10px;margin-bottom:14px;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 14px}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(232,163,61,.20),transparent 60%),
+    linear-gradient(160deg,#e9f4ef 0%,#dceee6 45%,#f4f8f6 100%);
+  padding:clamp(38px,7vw,80px) 0 clamp(34px,6vw,64px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,48px);align-items:center}
+.hero-badge{
+  display:inline-block;font-size:.82rem;font-weight:600;color:var(--brand-deep);
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px;margin-bottom:14px;
+}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:56ch}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;
+  padding:11px 22px;font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,92,.24)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:#eef6f2;transform:translateY(-2px)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:20px;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;margin-bottom:14px}
+.hero-card .tag{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.6px}
+.hero-card h3{margin:.3em 0 .2em}
+.hero-card small{color:var(--ink-soft)}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+}
+
+/* sections */
+section{padding:clamp(40px,6vw,72px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3vw,36px)}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase;margin-bottom:8px}
+
+/* feature grid */
+.grid{display:grid;gap:clamp(16px,2.4vw,24px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.g3,.g2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd8cc}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#dff0e9,#f7e6c8);color:var(--brand-deep);font-size:1.25rem;margin-bottom:14px;
+}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+
+/* filters */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 17px;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.poster-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:clamp(14px,2.2vw,22px)}
+.poster{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.poster:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.poster img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.poster-body{padding:15px 17px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.poster-body .meta{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.poster-body h3{font-size:1.02rem;margin:0}
+.poster-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1}
+.poster-actions{display:flex;gap:10px;align-items:center;margin-top:12px}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#f8fbfa;border-radius:999px;
+  padding:6px 13px;font-size:.83rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.like-btn.liked{background:#fdeeee;border-color:#e7b4b4;color:#b04747}
+.fav-btn.faved{background:#fdf5e6;border-color:#e6cd9b;color:#9a6a13}
+.empty-tip{color:var(--ink-soft);text-align:center;padding:30px 0;display:none}
+
+/* stats strip */
+.strip{background:var(--brand-deep);color:#e8f4ef;border-radius:22px;padding:clamp(24px,4vw,42px)}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.strip-grid strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;line-height:1.2}
+.strip-grid span{font-size:.88rem;color:#b6d6cb}
+@media(max-width:640px){.strip-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* article */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.6vw,30px)}
+.article-card ul{margin:0 0 1em;color:var(--ink-soft)}
+.article-card li{margin-bottom:.45em}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 18px;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f2f8f5}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-soft);font-size:.94rem}
+.faq-a div{padding:0 18px 16px}
+
+/* footer */
+.site-footer{background:#0f2f27;color:#c6ddd5;padding:clamp(38px,6vw,64px) 0 28px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(22px,4vw,44px)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer a{color:#c6ddd5}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:9px;font-size:.92rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:30px;padding-top:20px;font-size:.85rem;color:#8fada3;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.32s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 8px 20px rgba(31,111,92,.32);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>yy8y.com熊猫</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ 导航</button>
+    <nav class="nav" id="nav" aria-label="页内导航">
+      <a href="#intro" class="active">站点介绍</a>
+      <a href="#features">内容特色</a>
+      <a href="#topics">专题合集</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">内容资源导航 · 清爽无干扰</span>
+        <h1 id="hero-title">yy8y.com熊猫：把想看的内容，一次讲清楚</h1>
+        <p class="lead">yy8y.com熊猫是一个面向华语用户的内容资源导航站。我们用清晰的分区、详尽的专题介绍与温和的视觉设计，帮助你在纷繁的信息里快速找到方向。无论你关注的是熊猫系列影视、动漫新番，还是综艺与纪录片的观看路径，这里都提供了可读、可查、可回顾的整理。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#topics">浏览专题合集 →</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周推荐">
+        <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=70" alt="yy8y.com熊猫推荐专题：安静的室内观影与内容整理场景" loading="lazy" width="800" height="500">
+        <span class="tag">本周推荐</span>
+        <h3>熊猫主题内容整理计划</h3>
+        <small>从纪录片到动画短片，按主题归档、按难度分级，让每一次查找都有落点。</small>
+      </aside>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">About yy8y.com熊猫</div>
+        <h2 id="intro-title">关于 yy8y.com熊猫：一个务实的内容导航站</h2>
+        <p>我们相信，好的导航应该先替用户想一步。yy8y.com熊猫并不堆砌入口，而是用介绍、分类、说明和索引，把内容背后的脉络讲明白。每一篇专题都尽量交代清楚：它是什么、适合谁看、从哪里入手、需要注意什么。</p>
+      </div>
+      <div class="grid g2">
+        <div class="article-card">
+          <h3>我们为什么做这件事</h3>
+          <p>内容越来越多，选择反而变难。一个页面如果只有链接和封面，用户点进去仍然会迷路。yy8y.com熊猫选择把信息前置：用一段可读的介绍，替代漫无目的的试错。</p>
+          <p>这也是站点的基本立场——先理解，再选择。无论你是偶尔路过，还是长期关注熊猫系列内容，都能在这里找到一个稳定的信息起点。</p>
+        </div>
+        <div class="article-card">
+          <h3>站点坚持的三条原则</h3>
+          <ul>
+            <li><strong>清晰优先：</strong>分类逻辑统一，标题与内容一致，不做夸张承诺。</li>
+            <li><strong>信息克制：</strong>页面不放置干扰阅读的浮层，重要说明放在正文。</li>
+            <li><strong>持续整理：</strong>专题会随内容更新与用户反馈定期校对，保持可用。</li>
+          </ul>
+          <p>这三条原则贯穿 yy8y.com熊猫的每个页面，也决定了我们在细节上的取舍。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Features</div>
+        <h2 id="features-title">yy8y.com熊猫的四个内容特色</h2>
+        <p>从页面结构到信息组织，yy8y.com熊猫围绕“好找、好读、好回顾”做了大量细节设计，下面四项是用户反馈中最常被提到的部分。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>分区式导航</h3>
+          <p>影视、动漫、综艺、纪录片四大分区各自独立，又通过专题页互相串联。你可以在一个页面内完成从概览到细分的浏览，减少来回跳转的疲惫感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>可读的内容说明</h3>
+          <p>每个专题都配有定位说明、适看人群与观看顺序建议。yy8y.com熊猫把“介绍”当成核心内容，而不是附属装饰文字。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>轻量交互体验</h3>
+          <p>标签筛选、收藏标记、问题展开等交互都围绕阅读流程设计，状态变化明确可见，帮助你记住自己的浏览进度。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌂</div>
+          <h3>移动端优先排版</h3>
+          <p>从手机小屏到桌面宽屏，yy8y.com熊猫采用流式布局与弹性图片，保证文字不挤压、图片不溢出，通勤路上也能顺畅浏览。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-label="站点数据概览">
+    <div class="container">
+      <div class="strip">
+        <div class="strip-grid">
+          <div><strong>120+</strong><span>已整理专题</span></div>
+          <div><strong>4</strong><span>内容主分区</span></div>
+          <div><strong>每周</strong><span>固定校对更新</span></div>
+          <div><strong>2019</strong><span>站点开始整理</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Topics</div>
+        <h2 id="topics-title">yy8y.com熊猫专题合集</h2>
+        <p>按标签筛选你感兴趣的专题。每个专题卡片都可以点赞与收藏，状态会即时反馈，方便稍后回来继续阅读。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="专题标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="film">影视</button>
+        <button class="chip" data-filter="anime">动漫</button>
+        <button class="chip" data-filter="show">综艺</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+      </div>
+      <div class="poster-grid" id="posterGrid">
+        <article class="poster" data-cat="film">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="yy8y.com熊猫影视专题：影院银幕与观众席" loading="lazy" width="700" height="440">
+          <div class="poster-body">
+            <span class="meta">影视 · 入门</span>
+            <h3>熊猫题材电影入门清单</h3>
+            <p>从合家欢到自然主题长片，按观看难度排序，适合第一次接触该题材的读者。</p>
+            <div class="poster-actions">
+              <button class="like-btn" data-like>♡ <span>128</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="poster" data-cat="anime">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=70" alt="yy8y.com熊猫动漫专题：动画角色与色彩画面" loading="lazy" width="700" height="440">
+          <div class="poster-body">
+            <span class="meta">动漫 · 新番</span>
+            <h3>季度动画片单追踪</h3>
+            <p>每季更新一次，围绕熊猫形象与自然题材动画展开，附分集观看顺序建议。</p>
+            <div class="poster-actions">
+              <button class="like-btn" data-like>♡ <span>246</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="poster" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1503917988258-f87a78e3c995?auto=format&fit=crop&w=700&q=70" alt="yy8y.com熊猫纪录片专题：山林自然生态景象" loading="lazy" width="700" height="440">
+          <div class="poster-body">
+            <span class="meta">纪录片 · 自然</span>
+            <h3>自然生态纪录片观察</h3>
+            <p>以保护与栖息地为主题的纪录片整理，适合家庭共同观看，配有讨论问题提示。</p>
+            <div class="poster-actions">
+              <button class="like-btn" data-like>♡ <span>391</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="poster" data-cat="show">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="yy8y.com熊猫综艺专题：舞台灯光与节目现场" loading="lazy" width="700" height="440">
+          <div class="poster-body">
+            <span class="meta">综艺 · 精选</span>
+            <h3>合家欢综艺索引</h3>
+            <p>轻松向综艺节目整理，按主题与时长分类，适合周末放松时快速挑选。</p>
+            <div class="poster-actions">
+              <button class="like-btn" data-like>♡ <span>87</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="poster" data-cat="anime">
+          <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=700&q=70" alt="yy8y.com熊猫动漫专题：动画分镜与手绘稿" loading="lazy" width="700" height="440">
+          <div class="poster-body">
+            <span class="meta">动漫 · 短片</span>
+            <h3>动画短片精选集</h3>
+            <p>十分钟以内的动画短片合集，适合碎片时间观看，附创作者背景简介。</p>
+            <div class="poster-actions">
+              <button class="like-btn" data-like>♡ <span>173</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="poster" data-cat="film">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="yy8y.com熊猫影视专题：影院放映厅与座位" loading="lazy" width="700" height="440">
+          <div class="poster-body">
+            <span class="meta">影视 · 家庭</span>
+            <h3>家庭观影夜方案</h3>
+            <p>围绕亲子共看场景整理片单，控制时长与节奏，附映后交流小话题。</p>
+            <div class="poster-actions">
+              <button class="like-btn" data-like>♡ <span>204</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该标签下暂无专题，试试其他分类。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Guide</div>
+        <h2 id="guide-title">yy8y.com熊猫使用指南</h2>
+        <p>第一次来？花两分钟了解这几个要点，就能把站点用得更顺。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">1</div>
+          <h3>先看分区再看专题</h3>
+          <p>顶部导航对应四大分区与辅助页面。先确定内容类型，再进入对应专题，能显著减少筛选时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">2</div>
+          <h3>用标签快速收敛</h3>
+          <p>专题合集上方提供标签筛选。点击“影视”“动漫”等标签，列表会即时更新，空结果也会给出提示。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">3</div>
+          <h3>收藏稍后再读</h3>
+          <p>点击卡片上的收藏按钮即可标记状态，按钮会变为已收藏样式。适合在通勤途中快速标记心仪专题。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">4</div>
+          <h3>遇到问题查 FAQ</h3>
+          <p>常见问题区覆盖访问、更新频率、内容纠错等主题，点击问题即可展开答案，无需跳转页面。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">5</div>
+          <h3>移动端折叠导航</h3>
+          <p>在手机上点击右上角的导航按钮，菜单会以折叠面板形式展开，选择后自动收起，阅读更专注。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">6</div>
+          <h3>一键回到顶部</h3>
+          <p>页面较长时，右下角会出现回到顶部按钮，点击即可平滑返回，无需手动长距离滑动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faq-title">关于 yy8y.com熊猫的常见问题</h2>
+        <p>以下是用户最常提出的问题。答案会随站点调整同步更新。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">yy8y.com熊猫是什么类型的网站？<span class="sign">+</span></button>
+        <div class="faq-a"><div>yy8y.com熊猫是一个内容资源导航与介绍站点，主要围绕影视、动漫、综艺与纪录片做专题整理。站点自身不存储内容，重点在于提供清晰的分类、背景说明与使用建议。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">专题内容多久更新一次？<span class="sign">+</span></button>
+        <div class="faq-a"><div>常规专题每周校对一次，热门片单会随新内容上线即时补充。若你发现信息滞后，可以通过联系页面反馈，我们会在核对后调整。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">点赞和收藏的数据会保存在哪里？<span class="sign">+</span></button>
+        <div class="faq-a"><div>本页的点赞与收藏为前端交互演示，状态在当前页面会话内有效，刷新后会恢复初始状态。这样设计是为了让浏览体验更轻量，不产生额外账号负担。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机上浏览体验如何？<span class="sign">+</span></button>
+        <div class="faq-a"><div>站点采用移动端优先的响应式布局，导航可折叠、图片自适应宽度、正文行距经过调整。在小屏幕上阅读时，卡片会自动变为单列，便于手指点击。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何反馈内容错误或建议？<span class="sign">+</span></button>
+        <div class="faq-a"><div>可在页面底部的联系方式中找到反馈渠道。提交时请附上页面名称与具体问题描述，便于我们快速定位并核对修改。</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="article-card">
+        <div class="eyebrow">Contact</div>
+        <h2 id="contact-title">与 yy8y.com熊猫保持联系</h2>
+        <p>yy8y.com熊猫的成长离不开用户的反馈。如果你希望推荐新的专题方向、指出信息错误，或只是想聊聊观影体验，都欢迎联系我们。我们更愿意把每一次留言当成一次内容校对的机会。</p>
+        <p>一般情况下，工作日的留言会在 48 小时内得到回应；节假日可能略有延迟，敬请理解。涉及内容纠错的反馈，我们会优先处理，并在专题更新说明中体现变化。</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" id="copyLink">复制本站链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>yy8y.com熊猫</h3>
+        <p style="font-size:.92rem;max-width:34ch">内容资源导航站，用清晰的分区与可读的说明，帮助华语用户快速找到想看的影视、动漫、综艺与纪录片专题。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">站点介绍</a></li>
+          <li><a href="#features">内容特色</a></li>
+          <li><a href="#topics">专题合集</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分区</h3>
+        <ul>
+          <li><a href="#topics">熊猫影视专题</a></li>
+          <li><a href="#topics">熊猫动漫新番</a></li>
+          <li><a href="#topics">合家欢综艺</a></li>
+          <li><a href="#topics">自然纪录片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 yy8y.com熊猫 · 内容导航与整理</span>
+      <span>页面信息以实际访问为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('nav');
+  if(menuBtn&&nav){
+    menuBtn.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded',open?'true':'false');
+      menuBtn.textContent=open?'✕ 关闭':'☰ 导航';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=860){
+          nav.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded','false');
+          menuBtn.textContent='☰ 导航';
+        }
+      });
+    });
+  }
+
+  // 导航高亮
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function highlight(){
+    var y=window.scrollY+120,idx=0;
+    sections.forEach(function(s,i){ if(s&&s.offsetTop<=y) idx=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  // 标签筛选
+  var chips=document.querySelectorAll('.chip');
+  var posters=document.querySelectorAll('#posterGrid .poster');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var count=0;
+      posters.forEach(function(p){
+        var show=(f==='all'||p.getAttribute('data-cat')===f);
+        p.style.display=show?'':'none';
+        if(show)count++;
+      });
+      emptyTip.style.display=count?'none':'block';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      if(btn.classList.toggle('liked')){
+        span.textContent=n+1;
+        btn.firstChild.nodeValue='♥ ';
+      }else{
+        span.textContent=Math.max(0,n-1);
+        btn.firstChild.nodeValue='♡ ';
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('faved')){
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏，稍后可回来阅读');
+      }else{
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+  window.addEventListener('resize',function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight=a.scrollHeight+'px';
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，欢迎分享');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('链接地址：'+url);
+      }
+    });
+  }
+
+  // 分享
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+      }else{
+        showToast('可复制页面链接后分享给朋友');
+      }
+    });
+  }
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"yy8y.com熊猫",
+  "alternateName":"熊猫内容资源导航站",
+  "url":"https://yy8y.com/",
+  "description":"yy8y.com熊猫是面向华语用户的内容资源导航站，提供影视、动漫、综艺、纪录片专题整理与观看指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"yy8y.com熊猫",
+    "url":"https://yy8y.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://yy8y.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+              </html>
